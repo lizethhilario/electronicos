@@ -1,0 +1,206 @@
+/* ===========================
+   ESTILO GENERAL DEL SITIO
+=========================== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url("imagen/log.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #0a0808;
+}
+
+/* ===========================
+   ENCABEZADO
+=========================== */
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: rgba(214, 6, 162, 0.6);
+    border-bottom: 3px solid cyan;
+    box-shadow: 0 0 15px cyan;
+}
+
+.imagen-lateral {
+    width: 120px;
+    border-radius: 10px;
+}
+
+/* ===========================
+   MENÚ DE NAVEGACIÓN
+=========================== */
+nav {
+    background: rgba(0,0,0,0.7);
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: cyan;
+    margin: 0 20px;
+    font-size: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    text-shadow: 0 0 10px cyan;
+}
+
+/* ===========================
+   SECCIÓN BIENVENIDA
+=========================== */
+.bienvenida {
+    display: flex;
+    flex-direction: column;   /* 🔥 Ahora todo va vertical */
+    align-items: center;
+    padding: 50px;
+    gap: 40px;
+}
+
+.texto-bienvenida {
+    width: 40%;
+}
+
+.video-bienvenida {
+    width: 35%;
+    border: 3px solid cyan;
+    border-radius: 10px;
+    box-shadow: 0 0 20px cyan;
+}
+
+/* Tarjeta estilo neón (si deseas usarla) */
+.tarjeta-neon {
+    width: 40%;
+    padding: 20px;
+    background: rgba(0,0,0,0.6);
+    border: 2px solid cyan;
+    border-radius: 10px;
+    box-shadow: 
+        0 0 10px cyan,
+        0 0 20px cyan,
+        0 0 30px cyan;
+}
+
+/* ===========================
+   CATEGORÍAS
+=========================== */
+.categorias {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.btn-cat {
+    padding: 10px 20px;
+    background: #1d72ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn-cat:hover {
+    background: #0b4fcc;
+}
+
+/* ===========================
+   GRID DE PRODUCTOS
+=========================== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    justify-items: center;
+    margin-top: 20px;
+    width: 100%;
+}
+
+/* ===========================
+   TARJETAS DE PRODUCTO
+=========================== */
+.card {
+    background: white;
+    width: 260px;
+    text-align: center;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Imagen centada */
+.card img {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px auto;
+}
+
+.precio {
+    font-size: 22px;
+    font-weight: bold;
+    color: #c2185b;
+}
+
+/* Botones */
+.card .btn,
+button {
+    background-color: #ff1493;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.card .btn:hover,
+button:hover {
+    background-color: #ff0a7a;
+}
+/* CONTENEDOR CENTRAL DE LA PÁGINA DE PRODUCTOS */
+.contenedor-productos {
+    width: 100%;
+    display: flex;
+    justify-content: center;  /* 🔥 CENTRA TODA LA GRID COMPLETA */
+    margin-top: 20px;
+}
+
+
+/* Fila: texto + video */
+.fila-bienvenida {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Fila: texto + video */
+.fila-bienvenida {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Fila Misión / Visión */
+.fila-mision-vision {
+    margin-top: 40px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.fila-mision-vision div {
+    width: 45%;
+    background: #f8f8f8;
+    padding: 15px;
+    border-radius: 10px;
+}
+
